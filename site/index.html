@@ -14,13 +14,13 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hairpin — Hidden by the notch. Back within reach. Made by AriesZhou, with Hairpin’s pink-haired character.">
+<meta property="og:image:alt" content="Hairpin — Hidden by the notch. Back within reach. Made by WenXuan, with Hairpin’s pink-haired character.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hairpin — Reach the menu bar icons hidden behind the MacBook notch">
 <meta name="twitter:description" content="A tiny macOS menu bar app that keeps the icons hidden behind the MacBook notch within reach.">
 <meta name="twitter:image" content="https://hairpin.arieszhou.com/og-image.png">
-<meta name="twitter:image:alt" content="Hairpin — Hidden by the notch. Back within reach. Made by AriesZhou, with Hairpin’s pink-haired character.">
-<meta name="twitter:creator" content="@AriesZhou">
+<meta name="twitter:image:alt" content="Hairpin — Hidden by the notch. Back within reach. Made by WenXuan, with Hairpin’s pink-haired character.">
+<meta name="twitter:creator" content="@heywenxuan">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,8 +35,8 @@
   "sameAs": ["https://github.com/HiAriesZhou/Hairpin"],
   "author": {
     "@type": "Person",
-    "name": "AriesZhou",
-    "url": "https://x.com/AriesZhou"
+    "name": "WenXuan",
+    "url": "https://x.com/heywenxuan"
   }
 }
 </script>
@@ -315,7 +315,6 @@ footer { border-top: 1px solid var(--rule); padding-block: 56px 40px; color: var
 .foot-main { grid-area: main; display: grid; gap: 14px; justify-items: start; min-width: 0; }
 .foot .sign { font: italic 500 var(--step-2)/1 var(--display); color: var(--ink); }
 .credit { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.heart { width: 15px; height: 15px; color: var(--satin); }
 .author { display: inline-flex; align-items: center; gap: 7px; color: var(--ink); font-weight: 600; text-decoration: none; }
 .author img { width: 24px; height: 24px; border-radius: 50%; box-shadow: 0 0 0 1px var(--rule); }
 .author:hover { text-decoration: underline; }
@@ -551,7 +550,7 @@ footer { border-top: 1px solid var(--rule); padding-block: 56px 40px; color: var
   <div class="wrap foot">
     <div class="foot-main">
       <span class="sign">Hairpin</span>
-      <p class="credit" data-i18n="credit">Built with <svg class="heart" viewBox="0 0 16 16" role="img" aria-label="love"><path fill="currentColor" d="M8 14.2S1.8 10.4 1.8 6a3.3 3.3 0 0 1 6.2-1.6A3.3 3.3 0 0 1 14.2 6c0 4.4-6.2 8.2-6.2 8.2z"/></svg> by <a class="author" href="https://x.com/AriesZhou"><img src="avatar.jpg" alt="" width="24" height="24">AriesZhou</a></p>
+      <p class="credit" data-i18n="credit">Made by <a class="author" href="https://x.com/heywenxuan"><img src="avatar.jpg" alt="" width="24" height="24">WenXuan</a></p>
     </div>
     <a class="btn foot-download" href="https://github.com/HiAriesZhou/Hairpin/releases/latest/download/Hairpin.dmg">
       <svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="download">Download for Mac</span>
@@ -560,11 +559,11 @@ footer { border-top: 1px solid var(--rule); padding-block: 56px 40px; color: var
       <h2 id="contact-title" data-i18n="contactTitle">Get in touch</h2>
       <ul class="contact-list">
         <li>
-          <a class="contact-card" href="https://x.com/AriesZhou">
+          <a class="contact-card" href="https://x.com/heywenxuan">
             <span class="contact-icon"><svg aria-hidden="true"><use href="#i-x"/></svg><img class="contact-avatar" src="avatar.jpg" alt="" width="44" height="44"></span>
             <span class="contact-copy">
               <span class="contact-name">X</span>
-              <span class="contact-handle">@AriesZhou</span>
+              <span class="contact-handle">@heywenxuan</span>
               <span class="contact-desc" data-i18n="contactX">Follow what I’m building.</span>
             </span>
             <svg class="contact-arrow" aria-hidden="true"><use href="#i-out"/></svg>
@@ -651,8 +650,7 @@ footer { border-top: 1px solid var(--rule); padding-block: 56px 40px; color: var
   const MIN = 5, MAX = GLYPHS.length, SLOTS = 7; // SLOTS: extras that fit between the notch and the system icons
   const HOVER_OPEN = 500, HOVER_CLOSE = 300;
 
-  const HEART = label => `<svg class="heart" viewBox="0 0 16 16" role="img" aria-label="${label}"><path fill="currentColor" d="M8 14.2S1.8 10.4 1.8 6a3.3 3.3 0 0 1 6.2-1.6A3.3 3.3 0 0 1 14.2 6c0 4.4-6.2 8.2-6.2 8.2z"/></svg>`;
-  const AUTHOR = '<a class="author" href="https://x.com/AriesZhou"><img src="avatar.jpg" alt="" width="24" height="24">AriesZhou</a>';
+  const AUTHOR = '<a class="author" href="https://x.com/heywenxuan"><img src="avatar.jpg" alt="" width="24" height="24">WenXuan</a>';
   const T = {
     en: {
       eyebrow: "A menu bar app for MacBooks with a notch",
@@ -686,7 +684,7 @@ footer { border-top: 1px solid var(--rule); padding-block: 56px 40px; color: var
       l2: "An icon's look is captured while it's shown, so anything that changes, like unread counts or battery level, shows as it last looked.",
       l3: "With several displays, only the notched one (or the primary one) counts.",
       star: "Pin a star on GitHub",
-      credit: `Built with ${HEART("love")} by ${AUTHOR}`,
+      credit: `Made by ${AUTHOR}`,
       contactTitle: "Get in touch", contactX: "Follow what I’m building.", contactGithub: "Explore my open-source projects.",
       worksTitle: "More from the maker", worksAll: "All projects",
       worksHowler: "Capture part of the screen and ask.", worksHowlerMeta: "macOS",
@@ -728,7 +726,7 @@ footer { border-top: 1px solid var(--rule); padding-block: 56px 40px; color: var
       l2: "图标的样子是在它显示时截取的，会变化的内容（未读数、电量）显示的是最后一次可见时的状态。",
       l3: "接了多块显示器时，只看带刘海的那块（没有刘海时看主屏）。",
       star: "去 GitHub 别一颗星",
-      credit: `由 ${AUTHOR} 用 ${HEART("爱心")} 制作`,
+      credit: `由 ${AUTHOR} 制作`,
       contactTitle: "保持联系", contactX: "关注我正在做的新东西。", contactGithub: "看看我的开源项目。",
       worksTitle: "我做的其他工具", worksAll: "全部作品",
       worksHowler: "截取屏幕一角，随时提问。", worksHowlerMeta: "macOS",
